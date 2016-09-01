@@ -28,10 +28,13 @@ Caso você deseje pegar o ID utilizado pelo VSCODE para gerar uma nova chave, ve
 
 ##Gerar senha de acesso ao um ambiente.
 
-Para gerar uma chave devemos usar o VS Code Quick Open (atalho Ctrl + P),e digitar:
+Para gerar uma chave devemos usar o VS Code Quick Open (atalho Ctrl + P) e digitar:
+
 `>cipher `
+
 ##Pegando o codigo de liberação autorização TOTVS
 Caso você utilize liberação de compilação e necessite de uma para o VS code, abra o VS Code Quick Open (atalho Ctrl + P),e digitar:
+
 `>Código Autorização para ser solicitada pela Totvs`
 
 > Ao começar a digitar o comando o VS code ira já sugerir as correspondências, não sendo necessário digitar o comando inteiro.
