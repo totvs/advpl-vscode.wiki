@@ -40,3 +40,25 @@ Caso você utilize liberação de compilação e necessite de uma para o VS code
 > Ao começar a digitar o comando o VS code ira já sugerir as correspondências, não sendo necessário digitar o comando inteiro.
 
 Exemplo de arquivo de configuração:
+>     {
+>         "advpl.smartClientPath": "C:\\binarios\\P12\\last_tfs\\smartclient\\",
+>         "advpl.environment": "fluig",
+>         "advpl.includeList": "D:\\LIB120\\INCLUDE;D:\\LIB120\\INCLUDE-LIB",
+>             
+>         "advpl.startProgram": "U_teste1",
+>         "advpl.server": "localhost",
+>         "advpl.port": "1201",
+>         //Chave
+>         "advpl.authorization_generation": "20160831",
+
+>         // Data de validade da chave no formato yyyymmdd
+>         "advpl.authorization_validation": "20161129",
+
+>         // 1 - Para permitir substiuir fontes TOTVS, 0 para Não
+>         "advpl.authorization_permission": "1",
+
+>         // Chave de compilação
+>         "advpl.authorization_code": "013SPL036RFRR74A1E7671310",   
+>         "advpl.passwordCipher":"MWVjVTZodzNqd01NOUhHeEFZV1lkVUNHQWt1c2x2UlkzZXZJdnQybkphaVl2M1J3RE5QWGZSNjVxK3BQZnpJcDFsR0dQWnlUcnRPZkx6cXoyRGw4Wkd4N0lhYitBQW1VZ3FrZHNJd2ZVZXA2V1FsYktUd1luSzRsdm9FMGFTSng="
+
+>     }
