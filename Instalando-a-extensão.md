@@ -1,6 +1,9 @@
 Para instalar a extensão:
+
 Executar o VS Code Quick Open  Ctrl + P), cole o seguinte comando e pressione enter.
+
 `ext install advpl-vscode`
+
 
 Maiores informações sobre instalações de extensões podem ser encontradas em:
 
