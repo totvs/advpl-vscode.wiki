@@ -40,6 +40,7 @@ Caso você utilize liberação de compilação e necessite de uma para o VS code
 > Ao começar a digitar o comando o VS code ira já sugerir as correspondências, não sendo necessário digitar o comando inteiro.
 
 Exemplo de arquivo de configuração:
+
 `{
     "advpl.smartClientPath": "C:\\binarios\\P12\\last_tfs\\smartclient\\",
     "advpl.environment": "fluig",
@@ -48,7 +49,7 @@ Exemplo de arquivo de configuração:
     "advpl.startProgram": "SIGAFAT",
     "advpl.server": "localhost",
     "advpl.port": "1201",
-    `//Chave`
+    //Chave
     "advpl.authorization_generation": "20160831",
 
     // Data de validade da chave no formato yyyymmdd
