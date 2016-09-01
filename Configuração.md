@@ -41,7 +41,7 @@ Caso você utilize liberação de compilação e necessite de uma para o VS code
 
 Exemplo de arquivo de configuração:
 
-`{
+> `{
     "advpl.smartClientPath": "C:\\binarios\\P12\\last_tfs\\smartclient\\",
     "advpl.environment": "fluig",
     "advpl.includeList": "D:\\LIB120\\INCLUDE;D:\\LIB120\\INCLUDE-LIB",
@@ -61,7 +61,5 @@ Exemplo de arquivo de configuração:
     // Chave de compilação
     "advpl.authorization_code": "013SPL036RFRR74A1E7671350",   
     "advpl.passwordCipher":"MWVjVTZodzNqd01NOUhHeEFZV1lkVUNHQWt1c2x2UlkzZXZJdnQybkphaVl2M1J3RE5QWGZSNjVxK3BQZnpJcDFsR0dQWnlUcnRPZkx6cXoyRGw4Wkd4N0lhYitBQW1VZ3FrZHNJd2ZVZXA2V1FsYktUd1luSzRsdm9FMGFTSng="
-    
-    
 
 }`
