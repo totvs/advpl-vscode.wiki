@@ -1,0 +1,1 @@
+Para utilizar a extensão é necessário a configuração de algumas chaves.
