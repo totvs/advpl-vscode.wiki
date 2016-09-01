@@ -31,6 +31,9 @@ Caso você deseje pegar o ID utilizado pelo VSCODE para gerar uma nova chave, ve
 Para gerar uma chave devemos usar o VS Code Quick Open (atalho Ctrl + P) e digitar:
 
 `>cipher `
+Será apresentado um inputbox para digitar a senha. Ao confirmar o VsCode ira apresentar a senha criptografada.
+que deve ser colocada no `advpl.passwordCipher`.
+
 
 ##Pegando o código de liberação autorização TOTVS
 Caso você utilize liberação de compilação e necessite de uma para o VS code, abra o VS Code Quick Open (atalho Ctrl + P),e digitar:
