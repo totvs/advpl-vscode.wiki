@@ -23,6 +23,17 @@ Caso você deseje pegar o ID utilizado pelo VSCODE para gerar uma nova chave, ve
 * `advpl.authorization_validation`: Data de validade da chave no formato yyyyMMdd
 * `advpl.authorization_permission`: 1 - Para permitir substituir fontes TOTVS, 0 - para não pemitir
 * `advpl.authorization_code`: Chave de Autorização
+## Configuração de Encode dos arquivos.
+O Visual Code padrão utiliza utf8 como encode dos arquivos abertos. O TDS utiliza como padrao o windows1252, caso você
+utilize fontes nos dois ambientes é recomendando mudar o encode do utf8 para windows1252.
+
+Para proceder isso va em Files -> Preferences -> WorkSpace
+Será aberto na direta os valores default, e na esquerda os seus valores.
+// Place your settings in this file to overwrite default and user settings.
+`{`
+`"files.encoding": "windows1252"`
+`}`
+
 
 #Comandos adicionados ao visual code
 
