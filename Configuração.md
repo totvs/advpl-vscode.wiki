@@ -1,20 +1,36 @@
 Para utilizar a extensão é necessário a configuração de algumas chaves.
 Essas chaves podem estar tanto na WorkSpace Settings ou na User Settings
-
-* `advpl.smartClientPath`: Caminho completo para o diretório do smartclient. Esse diretório precisa possuir o apppre.exe e o smartclient.exe. Exemplo: `C:\\Protheus\\smartclient\\`
+> Atenção! A partir da versão 0.4.0, as configurações de ambientes devem ser feitas com o array `advpl.environments`
 * `advpl.serverVersion`.": Versão do server - Atualmente suporta apenas o 131227A
 * `advpl.server`: Server IP, Padrão: localhost                  
 * `advpl.port` : Porta do servidor
 * `advpl.environment`: Nome do ambiente que será feito o debug e a compilação
-* `advpl.language`: Língua do repositório, se não informado será português, valores permitidos: PORTUGUESE, ENGLISH, SPANISH
-* `advpl.rpoType`: Tipo do RPO, se não informado será  "TOP", valores permitidos: TOP, CTREE, DBF
 * `advpl.user`: Nome do usuário para se conectar no Protheus, se não informado utiliza "Admin"
 * `advpl.passwordCipher` : Senha criptografada do usuário de login no Protheus, para gerá-la utilize o comando CipherPassword
-
-    
 * `advpl.includeList`: Lista de diretórios separado por ponto-e-vírugla. Exemplo: `C:\\Protheus\\include\\;C:\\Protheus\\include_2\\`
-* `advpl.startProgram`: Módulo ou função que será sugerido no launch do Debug
+* `advpl.language`: Língua do repositório, se não informado será português, valores permitidos: PORTUGUESE, ENGLISH, SPANISH
+* `advpl.rpoType`: Tipo do RPO, se não informado será  "TOP", valores permitidos: TOP, CTREE, DBF
 
+> Atenção! Nova configuração de ambiente 
+> `advpl.environments` : Array com os ambientes configurados
+
+> Cada ambiente deve especificar:   
+> * `environment`: Nome do ambiente que será feito o debug e a compilação
+> * `serverVersion`.": Versão do server - Atualmente suporta apenas o 131227A
+> * `server`: Server IP, Padrão: localhost                  
+> * `port` : Porta do servidor
+> * `user`: Nome do usuário para se conectar no Protheus, se não informado utiliza "Admin"
+> * `passwordCipher` : Senha criptografada do usuário de login no Protheus, para gerá-la utilize o comando CipherPassword
+> * `includeList`: Lista de diretórios separado por ponto-e-vírugla. Exemplo: `C:\\Protheus\\include\\;C:\\Protheus\\include_2\\`
+> * `language`: Língua do repositório, se não informado será português, valores permitidos: PORTUGUESE, ENGLISH, SPANISH
+> * `rpoType`: Tipo do RPO, se não informado será  "TOP", valores permitidos: TOP, CTREE, DBF
+> 
+
+
+* `advpl.selectedEnvironment` Ambiente atualmente selecionado
+
+* `advpl.startProgram`: Módulo ou função que será sugerido no launch do Debug
+* `compileFolderRegex`: Regex que ira validar se na compilação de folders, o arquivo irá ser compilado ou não.
 
 
 As variáveis abaixo devem ser preenchidas caso você tenha uma senha de compilação.
@@ -57,13 +73,29 @@ Caso você utilize liberação de compilação e necessite de uma para o VS code
 
 Exemplo de arquivo de configuração:
 >     {
->         "advpl.smartClientPath": "C:\\binarios\\P12\\last_tfs\\smartclient\\",
->         "advpl.environment": "fluig",
->         "advpl.includeList": "D:\\LIB120\\INCLUDE;D:\\LIB120\\INCLUDE-LIB",
->             
->         "advpl.startProgram": "U_teste1",
->         "advpl.server": "localhost",
->         "advpl.port": "1201",
+>      "advpl.environments":[{
+>      "smartClientPath": "C:\\binarios\\P12\\last_tfs\\smartclient\\",
+>      "environment": "fluig",
+>      "includeList": "D:\\LIB120\\INCLUDE\\;D:\\LIB120\\INCLUDE-LIB\\",
+>      "server": "localhost",
+>      "port": "1201",
+>      "user": "Admin",
+>      "passwordCipher": 
+> " TDBlUVJ4UjhzelJpVVh6dnNUYzgyUkNkTlRHVldGREhzWFpCMWUxcFpjV1VaYWk4eU5ONmRMTGNkckZ5NGFYUUJVdGFGeG94RGhjMzJIRkhOV1JaMGxkWmFKYnMwMXQzYWZoTm92NTlmTFFKbi9DTzROVjY5Q0FUVmFlb1JNN28="
+>       
+>  
+>   },{
+>      "smartClientPath": "C:\\binarios\\P12\\last_tfs\\smartclient\\",
+>      "environment": "amb1",
+>      "includeList": "D:\\TOTVS\\LIB110\\INCLUDE\\;D:\\TOTVS\\LIB110\\INCLUDE-LIB\\",
+>      "server": "localhost",
+>      "port": "1101",
+>      "user": "Admin",
+>       "passwordCipher": >  "UmV3enhaUThxTEVnR1QwRXBEQ2lMZGlSRUFTM21mZ1l5WFhyYm5vRmRLL2t0Q3A3UEc3ZUdoZnJERHJkUDNOWkJySU1TamdES2N0OVhGNUFUSnl6S0toYU9IelhlY3FxQTJKNTZDR0xiK2VWa1ZrbVRGaDhVWXFrTjYvM2JiUnc="
+>  
+>   }],
+>      
+>   
 >         //Chave
 >         "advpl.authorization_generation": "20160831",
 
