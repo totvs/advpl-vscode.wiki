@@ -83,6 +83,7 @@ Exemplo de arquivo de configuração:
 >      "passwordCipher": " TDBXQzYWZoTm92NTlmTFFKbi9DTzROVjY5Q0FUVmFlb1JNN28="
 >        
 >   },{
+>
 >      "smartClientPath": "C:\\binarios\\P12\\last_tfs\\smartclient\\",
 >      "environment": "amb1",
 >      "includeList": "D:\\TOTVS\\LIB110\\INCLUDE\\;D:\\TOTVS\\LIB110\\INCLUDE-LIB\\",
