@@ -108,3 +108,8 @@ Exemplo de arquivo de configuração:
 >         "advpl.authorization_code": "013SPL032RFRR74F1E7671310",   
 >         
 >     }
+
+## Selecionando o Ambiente em execução
+Após configurar os ambientes, no canto inferior direito, do lado do esquilo é possível visualizar o ambiente corrente.
+Caso queira muda-lo basta clicar sobre a barra , será apresentando uma lista de ambientes configurados.
+
