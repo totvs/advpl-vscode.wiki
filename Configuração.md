@@ -80,8 +80,7 @@ Exemplo de arquivo de configuração:
 >      "server": "localhost",
 >      "port": "1201",
 >      "user": "Admin",
->      "passwordCipher": 
-> " TDBlUVJ4UjhzelJpVVh6dnNUYzgyUkNkTlRHVldGREhzWFpCMWUxcFpjV1VaYWk4eU5ONmRMTGNkckZ5NGFYUUJVdGFGeG94RGhjMzJIRkhOV1JaMGxkWmFKYnMwMXQzYWZoTm92NTlmTFFKbi9DTzROVjY5Q0FUVmFlb1JNN28="
+>      "passwordCipher": " TDBXQzYWZoTm92NTlmTFFKbi9DTzROVjY5Q0FUVmFlb1JNN28="
 >       
 >  
 >   },{
@@ -91,7 +90,7 @@ Exemplo de arquivo de configuração:
 >      "server": "localhost",
 >      "port": "1101",
 >      "user": "Admin",
->       "passwordCipher": >  "UmV3enhaUThxTEVnR1QwRXBEQ2lMZGlSRUFTM21mZ1l5WFhyYm5vRmRLL2t0Q3A3UEc3ZUdoZnJERHJkUDNOWkJySU1TamdES2N0OVhGNUFUSnl6S0toYU9IelhlY3FxQTJKNTZDR0xiK2VWa1ZrbVRGaDhVWXFrTjYvM2JiUnc="
+>       "passwordCipher": "elhlY3FxQTJKNTZDR0xiK2VWa1ZrbVRGaDhVWXFrTjYvM2JiUnc="
 >  
 >   }],
 >      
