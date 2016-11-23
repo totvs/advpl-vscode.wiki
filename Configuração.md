@@ -106,6 +106,5 @@ Exemplo de arquivo de configuração:
 
 >         // Chave de compilação
 >         "advpl.authorization_code": "013SPL032RFRR74F1E7671310",   
->         "advpl.passwordCipher":"MWVjVTZodzNqd01NOUhHeEFZV1lkVUNHQWt1c2x2UlkzZXZJdnQybkphaVl2M1J3RE5QWGZSNjVxK3BQZnpJcDFsR0dQWnlUcnRPZkx6cXoyRGw4Wkd4N0lhYitBQW1VZ3FrZHNJd2ZVZXA2V1FsYktUd1luSzRsdm9FMGFTSng="
-
+>         
 >     }
