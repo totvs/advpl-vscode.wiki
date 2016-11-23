@@ -81,8 +81,7 @@ Exemplo de arquivo de configuração:
 >      "port": "1201",
 >      "user": "Admin",
 >      "passwordCipher": " TDBXQzYWZoTm92NTlmTFFKbi9DTzROVjY5Q0FUVmFlb1JNN28="
->       
->  
+>        
 >   },{
 >      "smartClientPath": "C:\\binarios\\P12\\last_tfs\\smartclient\\",
 >      "environment": "amb1",
