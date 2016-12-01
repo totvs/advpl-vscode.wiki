@@ -16,10 +16,12 @@ Obs. O diretório precisa existir. Ele não será criado.
 
 Para gerar um patch devemos criar um novo arquivo de qualquer extensão. E colocarmos o nome com extensão de cada arquivo que queremos gerar, 1 por linha.
 Por exemplo, para gerar um patch com com os fontes fwapp e fwformview, criamos um arquivos assim:
-`
-fwapp.prw
-fwformview.prw
-`
+
+
+`fwapp.prw`
+
+`fwformview.prw`
+
 
 Apos criar e salvar o arquivo devemos seleciona-lo para a geração.
 Para fazer isso, devemos procurar o arquivo no lado esquerdo (no explorer do Vscode) clicar com o botao direto sobre o arquivo, e selecionar a opção:
