@@ -4,7 +4,10 @@ A seguir veremos com gerar os patchs e como aplicar os mesmos.
 
 # Configuração
 Antes de gerar o patch lembre-se de configurar a seguinte chave nas configurações do Json:
-'advpl.pathPatchBuild': 'c:\\patchs\\'
+
+`advpl.pathPatchBuild: c:\\patchs\\`
+
+
 C:\Patch é o padrão.
 
 Obs. O diretório precisa existir. Ele não será criado.
