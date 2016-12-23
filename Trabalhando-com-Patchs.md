@@ -36,7 +36,6 @@ Dessa maneira, podemos deixar vários arquivos com diversos configurações de p
 
 # Aplicar
 
-Com o ambiente correto selecionado, basta achar o arquivo do patch no explorer do vscode, clicar com o botão direito e
-com o arquivo selecionado, utilize o comando(F1 ou CTRL+SHIFT+P):
+Com o ambiente correto selecionado, basta achar o arquivo do patch no explorer do vscode, clicar com o botão direito clicar em:
 
 Advpl - Path Apply - Aplica um Patch(PTM).
