@@ -42,3 +42,11 @@ Advpl - Path Apply - Aplica um Patch(PTM).
 
 
 Para visualizar os resultados, abra o console em View->OutPut(Ctrl+Shift+U) do lado direito, escolha no combo box Advpl
+
+# Inspecionar as informações contidas no patch
+
+Com o ambiente correto selecionado, basta achar o arquivo do patch no explorer do vscode, clicar com o botão direito clicar em:
+
+Advpl - Path Info - Mostra o conteúdo de um pacote/Patch(PTM).
+
+Um novo arquivo chamado patchInfo.log será criado na workspace com o resultado da analise do patch, mostando os fontes e suas respectivas datas.
