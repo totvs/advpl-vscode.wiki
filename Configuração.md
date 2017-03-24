@@ -32,6 +32,9 @@ Essas chaves podem estar tanto na WorkSpace Settings ou na User Settings
 * `advpl.startProgram`: Módulo ou função que será sugerido no launch do Debug
 * `compileFolderRegex`: Regex que ira validar se na compilação de folders, o arquivo irá ser compilado ou não.
 
+Compilação
+* `advpl.compile_force_recompile` : Caso esteja como true, força recompilar os fontes mesmo que não tiveram alteração.
+
 
 As variáveis abaixo devem ser preenchidas caso você tenha uma senha de compilação.
 Caso você deseje pegar o ID utilizado pelo VSCODE para gerar uma nova chave, veja o comando getAuthorizationId 
