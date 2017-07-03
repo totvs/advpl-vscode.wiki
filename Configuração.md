@@ -1,17 +1,5 @@
 Para utilizar a extensão é necessário a configuração de algumas chaves.
 Essas chaves podem estar tanto na WorkSpace Settings ou na User Settings
-> Atenção! A partir da versão 0.4.0, as configurações de ambientes devem ser feitas com o array `advpl.environments`
-* `advpl.serverVersion`.": Versão do server - Atualmente suporta apenas o 131227A
-* `advpl.server`: Server IP, Padrão: localhost                  
-* `advpl.port` : Porta do servidor
-* `advpl.environment`: Nome do ambiente que será feito o debug e a compilação
-* `advpl.user`: Nome do usuário para se conectar no Protheus, se não informado utiliza "Admin"
-* `advpl.passwordCipher` : Senha criptografada do usuário de login no Protheus, para gerá-la utilize o comando CipherPassword
-* `advpl.includeList`: Lista de diretórios separado por ponto-e-vírugla. Exemplo: `C:\\Protheus\\include\\;C:\\Protheus\\include_2\\`
-* `advpl.language`: Língua do repositório, se não informado será português, valores permitidos: PORTUGUESE, ENGLISH, SPANISH
-* `advpl.rpoType`: Tipo do RPO, se não informado será  "TOP", valores permitidos: TOP, CTREE, DBF
-
-> Atenção! Nova configuração de ambiente 
 > `advpl.environments` : Array com os ambientes configurados
 
 > Cada ambiente deve especificar:   
