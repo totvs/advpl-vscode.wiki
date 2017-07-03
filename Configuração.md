@@ -16,7 +16,7 @@ Essas chaves podem estar tanto na WorkSpace Settings ou na User Settings
 
 > Cada ambiente deve especificar:   
 > * `environment`: Nome do ambiente que será feito o debug e a compilação
-> * `serverVersion`.": Versão do server - Atualmente suporta apenas o 131227A
+> * `serverVersion`.": Versão do server - Atualmente suporta o 131227A e o 170117A.
 > * `server`: Server IP, Padrão: localhost                  
 > * `port` : Porta do servidor
 > * `user`: Nome do usuário para se conectar no Protheus, se não informado utiliza "Admin"
@@ -48,7 +48,7 @@ O Visual Code padrão utiliza utf8 como encode dos arquivos abertos. O TDS utili
 utilize fontes nos dois ambientes é recomendando mudar o encode do utf8 para windows1252.
 
 
-Para proceder isso va em Files -> Preferences -> WorkSpace
+Para proceder isso vá em Files -> Preferences -> WorkSpace
 Será aberto na direta os valores default, e na esquerda os seus valores.
 
 `{`
