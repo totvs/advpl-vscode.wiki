@@ -25,11 +25,8 @@ Por exemplo, para gerar um patch com com os fontes fwapp e fwformview, criamos u
 
 Apos criar e salvar o arquivo devemos seleciona-lo para a geração.
 Para fazer isso, devemos procurar o arquivo no lado esquerdo (no explorer do Vscode) clicar com o botao direto sobre o arquivo, e selecionar a opção:
-Advpl - Path Set File to Build - Define qual arquivo texto será usado com a lista de arquivos para se gerar o patch.
 
-Com o arquivo selecionado, utilize o comando(F1 ou CTRL+SHIFT+P):
-
-Advpl - Path Build - Gera um dos fontes selecionados Patch(PTM).
+Advpl - Patch - Build - Cria um patch Patch(PTM) da lista de arquivo.
 
 Obs
 Dessa maneira, podemos deixar vários arquivos com diversos configurações de patch e selecionar o que precisa para gerar;
