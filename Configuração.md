@@ -29,6 +29,10 @@ Exemplo: `/Applications/`
 
 Compilação
 * `advpl.compile_force_recompile` : Caso esteja como true, força recompilar os fontes mesmo que não tiveram alteração.
+* `advpl.compile_threads` : Numero de Threads que serão utilizadas quando se compila uma Folder, o padrão é 4. Aumentar para mais de 4 Threads, fara o uso de CPU ficar bem alto
+
+Log 
+* `advpl.logger`: Crie um log da execução
 
 ### Chave de compilação
 [Clique aqui](https://github.com/killerall/advpl-vscode/wiki/Chave-de-compila%C3%A7%C3%A3o#preenchimento-baseado-no-arquivo-de-chave-de-compila%C3%A7%C3%A3o-aut) para ver como trabalhar com chave de compilação
