@@ -23,13 +23,8 @@ Essas chaves podem estar tanto na WorkSpace Settings ou na User Settings
 Compilação
 * `advpl.compile_force_recompile` : Caso esteja como true, força recompilar os fontes mesmo que não tiveram alteração.
 
-
-As variáveis abaixo devem ser preenchidas caso você tenha uma senha de compilação.
-Caso você deseje pegar o ID utilizado pelo VSCODE para gerar uma nova chave, veja o comando getAuthorizationId 
-* `advpl.authorization_generation`: Data de geração da chave no formato yyyyMMdd
-* `advpl.authorization_validation`: Data de validade da chave no formato yyyyMMdd
-* `advpl.authorization_permission`: 1 - Para permitir substituir fontes TOTVS, 0 - para não pemitir
-* `advpl.authorization_code`: Chave de Autorização
+### Chave de compilação
+[Clique aqui](https://github.com/killerall/advpl-vscode/wiki/Chave-de-compila%C3%A7%C3%A3o#preenchimento-baseado-no-arquivo-de-chave-de-compila%C3%A7%C3%A3o-aut) para ver como trabalhar com chave de compilação
 
 ## Configuração de Encode dos arquivos.
 O Visual Code padrão utiliza utf8 como encode dos arquivos abertos. O TDS utiliza como padrão o windows1252, caso você
