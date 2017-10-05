@@ -39,9 +39,9 @@ Será aberto na direta os valores default, e na esquerda os seus valores.
 `}`
 
 
-#Comandos adicionados ao visual code
+# Comandos adicionados ao visual code
 
-##Gerar senha de acesso ao um ambiente.
+## Gerar senha de acesso ao um ambiente.
 
 Para gerar uma chave devemos usar o VS Code Quick Open (atalho Ctrl + P) e digitar:
 
@@ -50,7 +50,7 @@ Será apresentado um inputbox para digitar a senha. Ao confirmar o VsCode ira ap
 que deve ser colocada no `advpl.passwordCipher`.
 
 
-##Pegando o código de liberação autorização TOTVS
+## Pegando o código de liberação autorização TOTVS
 Caso você utilize liberação de compilação e necessite de uma para o VS code, abra o VS Code Quick Open (atalho Ctrl + P),e digitar:
 
 `>Código Autorização para ser solicitada pela Totvs`
@@ -83,13 +83,13 @@ Exemplo de arquivo de configuração:
 >   
 >         //Chave
 >         "advpl.authorization_generation": "20160831",
-
+>
 >         // Data de validade da chave no formato yyyymmdd
 >         "advpl.authorization_validation": "20161129",
-
+>
 >         // 1 - Para permitir substiuir fontes TOTVS, 0 para Não
 >         "advpl.authorization_permission": "1",
-
+>
 >         // Chave de compilação
 >         "advpl.authorization_code": "013SPL032RFRR74F1E7671310",   
 >         
