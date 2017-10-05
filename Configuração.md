@@ -1,10 +1,17 @@
-Para utilizar a extensão é necessário a configuração de algumas chaves.
-Essas chaves podem estar tanto na WorkSpace Settings ou na User Settings
+Essa extensão contribui com as seguintes configurações.
+
+* `advpl.smartClientPath`: Caminho completo para o diretório do smartclient. Esse diretório precisa possuir o apppre.exe e o smartclient.exe. 
+
+Exemplo: `C:\\Protheus\\smartclient\\`
+No caso de OSX:
+Exemplo: `/Applications/`
+
 > `advpl.environments` : Array com os ambientes configurados
 
 > Cada ambiente deve especificar:   
+> * `name` : Nome para o ambiente, caso não informado sera utilizado o enviroment para a seleção
 > * `environment`: Nome do ambiente que será feito o debug e a compilação
-> * `serverVersion`.": Versão do server - Atualmente suporta o 131227A e o 170117A.
+> * `serverVersion`.": Versão do server - Atualmente suporta o 131227A , 170117A
 > * `server`: Server IP, Padrão: localhost                  
 > * `port` : Porta do servidor
 > * `user`: Nome do usuário para se conectar no Protheus, se não informado utiliza "Admin"
@@ -34,12 +41,24 @@ utilize fontes nos dois ambientes é recomendando mudar o encode do utf8 para wi
 Para proceder isso vá em Files -> Preferences -> WorkSpace
 Será aberto na direta os valores default, e na esquerda os seus valores.
 
-`{`
-`"files.encoding": "windows1252"`
-`}`
-
+```
+{
+"files.encoding": "windows1252"
+}
+```
 
 # Comandos adicionados ao visual code
+
+## Configuração de Patchs
+* `advpl.pathPatchBuild` :  Patch do cliente que deve existir para geracao de patchs. Caso o arquivo ja exista, será sobrescrito.
+
+## Debug
+* `advpl.debug_multiThread` : Caso seja colocado com true, habilita o debug multi Thread.
+* `advpl.debug_ignoreSourceNotFound` : Ignorar os fontes não encotrados no debug.
+* `advpl.debug_showTables` : Mostra as tabelas abertas.
+* `advpl.debug_showPrivates` : Mostra as variaveis Privates.
+* `advpl.debug_showPublic` : Mostra as variaveis Publicas.
+* `advpl.debug_showStatics` : Mostra as variaveis Estaticas .
 
 ## Gerar senha de acesso ao um ambiente.
 
@@ -58,42 +77,35 @@ Caso você utilize liberação de compilação e necessite de uma para o VS code
 > Ao começar a digitar o comando o VS code ira já sugerir as correspondências, não sendo necessário digitar o comando inteiro.
 
 Exemplo de arquivo de configuração:
->     {
->      "advpl.environments":[{
->      "smartClientPath": "C:\\binarios\\P12\\last_tfs\\smartclient\\",
->      "environment": "fluig",
->      "includeList": "D:\\LIB120\\INCLUDE\\;D:\\LIB120\\INCLUDE-LIB\\",
->      "server": "localhost",
->      "port": "1201",
->      "user": "Admin",
->      "passwordCipher": " TDBXQzYWZoTm92NTlmTFFKbi9DTzROVjY5Q0FUVmFlb1JNN28="
->        
->   },{
->
->      "smartClientPath": "C:\\binarios\\P12\\last_tfs\\smartclient\\",
->      "environment": "amb1",
->      "includeList": "D:\\TOTVS\\LIB110\\INCLUDE\\;D:\\TOTVS\\LIB110\\INCLUDE-LIB\\",
->      "server": "localhost",
->      "port": "1101",
->      "user": "Admin",
->       "passwordCipher": "elhlY3FxQTJKNTZDR0xiK2VWa1ZrbVRGaDhVWXFrTjYvM2JiUnc="
->  
->   }],
->      
->   
->         //Chave
->         "advpl.authorization_generation": "20160831",
->
->         // Data de validade da chave no formato yyyymmdd
->         "advpl.authorization_validation": "20161129",
->
->         // 1 - Para permitir substiuir fontes TOTVS, 0 para Não
->         "advpl.authorization_permission": "1",
->
->         // Chave de compilação
->         "advpl.authorization_code": "013SPL032RFRR74F1E7671310",   
->         
->     }
+```
+{
+  "advpl.environments":[{
+    "smartClientPath": "C:\\binarios\\P12\\last_tfs\\smartclient\\",
+    "environment": "fluig",
+    "includeList": "D:\\LIB120\\INCLUDE\\;D:\\LIB120\\INCLUDE-LIB\\",
+    "server": "localhost",
+    "port": "1201",
+    "user": "Admin",
+    "passwordCipher": " TDBXQzYWZoTm92NTlmTFFKbi9DTzROVjY5Q0FUVmFlb1JNN28="
+   },{
+     "smartClientPath": "C:\\binarios\\P12\\last_tfs\\smartclient\\",
+     "environment": "amb1",
+     "includeList": "D:\\TOTVS\\LIB110\\INCLUDE\\;D:\\TOTVS\\LIB110\\INCLUDE-LIB\\",
+     "server": "localhost",
+     "port": "1101",
+     "user": "Admin",
+     "passwordCipher": "elhlY3FxQTJKNTZDR0xiK2VWa1ZrbVRGaDhVWXFrTjYvM2JiUnc="
+   }],
+   //Chave
+   "advpl.authorization_generation": "20160831",
+   // Data de validade da chave no formato yyyymmdd
+   "advpl.authorization_validation": "20161129",
+   // 1 - Para permitir substiuir fontes TOTVS, 0 para Não
+   "advpl.authorization_permission": "1",
+   // Chave de compilação
+   "advpl.authorization_code": "013SPL032RFRR74F1E7671310"  
+}
+```
 
 ## Selecionando o Ambiente em execução
 Após configurar os ambientes, no canto inferior direito, do lado do esquilo é possível visualizar o ambiente corrente.
