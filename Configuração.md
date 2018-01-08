@@ -1,11 +1,5 @@
 Essa extensão contribui com as seguintes configurações.
 
-* `advpl.smartClientPath`: Caminho completo para o diretório do smartclient. Esse diretório precisa possuir o apppre.exe e o smartclient.exe. 
-
-Exemplo: `C:\\Protheus\\smartclient\\`
-No caso de OSX:
-Exemplo: `/Applications/`
-
 > `advpl.environments` : Array com os ambientes configurados
 
 > Cada ambiente deve especificar:   
@@ -17,6 +11,8 @@ Exemplo: `/Applications/`
 > * `user`: Nome do usuário para se conectar no Protheus, se não informado utiliza "Admin"
 > * `passwordCipher` : Senha criptografada do usuário de login no Protheus, para gerá-la utilize o comando CipherPassword
 > * `includeList`: Lista de diretórios separado por ponto-e-vírugla. Exemplo: `C:\\Protheus\\include\\;C:\\Protheus\\include_2\\`
+> * `advpl.smartClientPath`: Caminho completo para o diretório do smartclient. Esse diretório precisa possuir o apppre.exe e o smartclient.exe. Exemplo: `C:\\Protheus\\smartclient\\`  No caso de OSX: Exemplo: `/Applications/`
+
 > * `language`: Língua do repositório, se não informado será português, valores permitidos: PORTUGUESE, ENGLISH, SPANISH
 > * `rpoType`: Tipo do RPO, se não informado será  "TOP", valores permitidos: TOP, CTREE, DBF
 > 
