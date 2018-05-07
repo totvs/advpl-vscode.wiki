@@ -1,4 +1,7 @@
 # Procedimento necessario para Linux ou Mac
+
+A extensão usa o OpenSSL, portanto instale no seu sistema, caso não esteja instalado.
+
 Depois de instalar a extensão é necessario descompactar a pasta que esta dentro de:
 
 ~/.vscode/extension/killerall.x.x.x/bin/alpha/linux ou /mac
