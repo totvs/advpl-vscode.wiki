@@ -4,11 +4,11 @@ A extensão usa o OpenSSL, portanto instale no seu sistema, caso não esteja ins
 
 Depois de instalar a extensão é necessario descompactar a pasta que esta dentro de:
 
-~/.vscode/extension/killerall.x.x.x/bin/alpha/linux ou /mac
+`~/.vscode/extension/killerall.x.x.x/bin/alpha/linux ou /mac`
 
 e decompactar o executavel:
 
-tar -vzxf AdvplDebugBridge-linux.tar.gz ou AdvtecDebugBridgeMAC.zip
+`tar -vzxf AdvplDebugBridge-linux.tar.gz ou AdvtecDebugBridgeMAC.zip`
 
 ## Observação para o Linux
 
@@ -18,6 +18,7 @@ No mint:
 `#apt-get install ia32-libs `
 
 No Ubuntu:
+
 `$sudo dpkg --add-architecture i386`
 
 `$sudo apt-get update`
