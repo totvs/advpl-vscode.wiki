@@ -30,7 +30,7 @@ No arquivo de recurso de localização, para a entrada exemplo acima, deverá se
  
 Será necessário instalar o [Gulp](https://gulpjs.com/)
  
-A lista de línguas localizadas está definida no arquivo `./gulpfile.json` no seguinte trecho de código (formato [ISO639-2](https://www.loc.gov/standards/iso639-2/php/code_list.php)):
+A lista de idiomas localizados está definida no arquivo `./gulpfile.json` no seguinte trecho de código (formato [ISO639-2](https://www.loc.gov/standards/iso639-2/php/code_list.php)):
  
 ```js
 const languages = ['ptb','enu','rus'];
