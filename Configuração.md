@@ -13,8 +13,8 @@ Essa extensão contribui com as seguintes configurações.
 > * `includeList`: Lista de diretórios separado por ponto-e-vírugla. Exemplo: `C:\\Protheus\\include\\;C:\\Protheus\\include_2\\`
 > * `advpl.smartClientPath`: Caminho completo para o diretório do smartclient. Esse diretório precisa possuir o apppre.exe e o smartclient.exe. Exemplo: `C:\\Protheus\\smartclient\\`  No caso de OSX: Exemplo: `/Applications/`
 
-> * `language`: Língua do repositório, se não informado será português, valores permitidos: PORTUGUESE, ENGLISH, SPANISH
-> * `rpoType`: Tipo do RPO, se não informado será  "TOP", valores permitidos: TOP, CTREE, DBF
+> * `totvs_language`: Permite ADVPL ou 4GL, se não for informado assume ADVPL.
+
 > 
 
 
