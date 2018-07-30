@@ -10,7 +10,7 @@ Essa extensão contribui com as seguintes configurações.
 > * `port` : Porta do servidor
 > * `user`: Nome do usuário para se conectar no Protheus, se não informado utiliza "Admin"
 > * `passwordCipher` : Senha criptografada do usuário de login no Protheus, para gerá-la utilize o comando CipherPassword
-> * `includeList`: Lista de diretórios separado por ponto-e-vírugla. Exemplo: `C:\\Protheus\\include\\;C:\\Protheus\\include_2\\`
+> * `includeList`: Lista de diretórios separado por ponto-e-vírugla. Exemplo: `C:\\Protheus\\include\\;C:\\Protheus\\include_2\\` (É possível utilizar "${workspaceRoot}" para compor o *path*, ex: "${workspaceRoot}/include")
 > * `advpl.smartClientPath`: Caminho completo para o diretório do smartclient. Esse diretório precisa possuir o apppre.exe e o smartclient.exe. Exemplo: `C:\\Protheus\\smartclient\\`  No caso de OSX: Exemplo: `/Applications/smartclient.app/Contents/MacOS/`
 
 > * `totvs_language`: Permite ADVPL ou 4GL, se não for informado assume ADVPL.
@@ -50,7 +50,7 @@ Será aberto na direta os valores default, e na esquerda os seus valores.
 # Comandos adicionados ao visual code
 
 ## Configuração de Patchs
-* `advpl.pathPatchBuild` :  Patch do cliente que deve existir para geracao de patchs. Caso o arquivo ja exista, será sobrescrito.
+* `advpl.pathPatchBuild` :  Patch do cliente que deve existir para geracao de patchs. Caso o arquivo ja exista, será sobrescrito (É possível utilizar "${workspaceRoot}" para compor o *path*, ex: "${workspaceRoot}/patchBuild").
 
 ## Debug
 * `advpl.debug_multiThread` : Caso seja colocado com true, habilita o debug multi Thread.
@@ -110,4 +110,3 @@ Exemplo de arquivo de configuração:
 ## Selecionando o Ambiente em execução
 Após configurar os ambientes, no canto inferior direito, do lado do esquilo é possível visualizar o ambiente corrente.
 Caso queira muda-lo basta clicar sobre a barra , será apresentando uma lista de ambientes configurados.
-
