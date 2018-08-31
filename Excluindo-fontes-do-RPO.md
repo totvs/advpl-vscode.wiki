@@ -1,5 +1,5 @@
 
-Abra o VS Code Quick Open (atalho Ctrl + P),e escolher:
+Abra o VS Code Quick Open (atalho Ctrl + Shift + P),e escolher:
 
 `Advpl - Env - Excluir um(s) fonte(s) do RPO.`
 
