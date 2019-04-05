@@ -61,6 +61,13 @@ Agora selecione a visualização de debug, e altera o launch para reply debuy, c
 
 ![image](https://user-images.githubusercontent.com/4764609/54455734-52d76080-473b-11e9-8c34-8711a1cb9b09.png)
 
+Na barra de views, existira um novo icone onde os fontes do replay com suas informações:
+![](![image](https://user-images.githubusercontent.com/4764609/55646236-11bdf380-57b1-11e9-8562-f5cb79f45a1a.png))
+
+No primeiro nivel da arvore é apresentado os fontes com a data de compilação do fonte,
+A se abrir temos todas as linhas chamadas no tempo daquele fonte.
+
+
 Pronto!
 Coloque os pontos de paradas que desejar, e execute com F5 (Debugar).
 
