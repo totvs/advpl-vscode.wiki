@@ -14,7 +14,7 @@ Obs. O diretório precisa existir. Ele não será criado.
 
 # Criando um patch
 
-Para gerar um patch devemos criar um novo arquivo de qualquer extensão. E colocarmos o nome com extensão de cada arquivo que queremos gerar, 1 por linha.
+Para gerar um patch devemos criar um novo arquivo com a extensão(.txt). E colocarmos o nome com extensão de cada arquivo que queremos gerar, 1 por linha.
 Por exemplo, para gerar um patch com com os fontes fwapp e fwformview, criamos um arquivos assim:
 
 
