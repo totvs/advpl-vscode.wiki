@@ -1,5 +1,3 @@
-# Gerenciador de Ambientes
-
 A partir da release 0.12 a extensão possui um novo recurso que dará mais acessibilidade e melhor experiência para o usuário.
 
 Agora é possível Gerenciar de forma intuitiva todos os ambientes já configurados e até mesmo os novos que forem sendo criados:
