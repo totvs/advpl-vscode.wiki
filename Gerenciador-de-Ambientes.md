@@ -28,6 +28,8 @@ Adicionar ambiente via Wizzard | Barra de Título | -
 - Para importar os ambientes de um serviço, é necessário que pelo menos um ambiente válido esteja configurado e conectado;
 - A opção ``importar todos os ambientes`` é um dos melhores recursos do Gerenciador de Ambientes. Ao clicar nesta opção a extensão irá buscar **todos os ambientes (RPO) configurados no AppServer que está conectado** (por isso só funciona em serviços conectados), e irá adicionar automaticamente nas configurações do VsCode todos os ambientes que **ainda não estão configurados**, considerando as configurações do **primeiro ambiente relacionado ao serviço base (usuário, senha, SmartClient path, Include path, ...)**;
 
+- É recomendado **renomear os ambientes que foram importados** para evitar conflitos com outros Environments (Ambientes, RPO) com o mesmo nome.
+
 > **Importante!** Se você não utiliza Workspace ou suas configurações de ambientes não estão definidas nas Configurações do Workspace, a extensão irá fazer uma cópia para as configurações do Workspace e o VsCode por padrão priorizará as configurações do Workspace.
 
 ### Renomear
