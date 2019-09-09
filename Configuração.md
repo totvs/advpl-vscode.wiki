@@ -11,7 +11,7 @@ Essa extensão contribui com as seguintes configurações.
 > * `user`: Nome do usuário para se conectar no Protheus, se não informado utiliza "Admin"
 > * `passwordCipher` : Senha criptografada do usuário de login no Protheus, para gerá-la utilize o comando CipherPassword
 > * `includeList`: Lista de diretórios separado por ponto-e-vírugla. Exemplo: `C:\\Protheus\\include\\;C:\\Protheus\\include_2\\` (É possível utilizar "${workspaceRoot}" para compor o *path*, ex: "${workspaceRoot}/include")
-> * `advpl.smartClientPath`: Caminho completo para o diretório do smartclient. Esse diretório precisa possuir o apppre.exe e o smartclient.exe. Exemplo: `C:\\Protheus\\smartclient\\`  No caso de OSX: Exemplo: `/Applications/smartclient.app/Contents/MacOS/`
+> * `smartClientPath`: Caminho completo para o diretório do smartclient. Esse diretório precisa possuir o apppre.exe e o smartclient.exe. Exemplo: `C:\\Protheus\\smartclient\\`  No caso de OSX: Exemplo: `/Applications/smartclient.app/Contents/MacOS/`
 
 > * `totvs_language`: Permite ADVPL ou 4GL, se não for informado assume ADVPL.
 
