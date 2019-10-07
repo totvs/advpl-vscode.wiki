@@ -62,7 +62,7 @@ Será aberto na direta os valores default, e na esquerda os seus valores.
 
 ## Gerar senha de acesso ao um ambiente.
 
-Para gerar uma chave devemos usar o VS Code Quick Open (atalho Ctrl + P) e digitar:
+Para gerar uma chave devemos usar o VS Code Quick Open (atalho Ctrl + Shift + P) e digitar:
 
 `>cipher `
 Será apresentado um inputbox para digitar a senha. Ao confirmar o VsCode ira apresentar a senha criptografada.
