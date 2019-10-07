@@ -70,7 +70,7 @@ que deve ser colocada no `advpl.passwordCipher`.
 
 
 ## Pegando o código de liberação autorização TOTVS
-Caso você utilize liberação de compilação e necessite de uma para o VS code, abra o VS Code Quick Open (atalho Ctrl + P),e digitar:
+Caso você utilize liberação de compilação e necessite de uma para o VS code, abra o VS Code Quick Open (atalho Ctrl + Shift + P),e digitar:
 
 `>Código Autorização para ser solicitada pela Totvs`
 
