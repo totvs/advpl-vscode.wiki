@@ -9,8 +9,8 @@
 * [Trabalhando com Patchs][patch]
 * [Compilação de lista de arquivo][comptxt]
 * [Excluindo fontes do RPO][excluir]
-* [Gerar Cliente de Web Service] [webservice]
-* [Localização] [local]
+* [Gerar Cliente de Web Service][webservice]
+* [Localização][local]
 
 [install]: https://github.com/totvs/advpl-vscode/wiki/Instalando-a-extens%C3%A3o
 [cfg]: https://github.com/totvs/advpl-vscode/wiki/Configura%C3%A7%C3%A3o
