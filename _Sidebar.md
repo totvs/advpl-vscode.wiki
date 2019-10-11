@@ -9,6 +9,8 @@
 * [Trabalhando com Patchs][patch]
 * [Compilação de lista de arquivo][comptxt]
 * [Excluindo fontes do RPO][excluir]
+* [Gerar Cliente de Web Service] [webservice]
+* [Localização] [local]
 
 [install]: https://github.com/totvs/advpl-vscode/wiki/Instalando-a-extens%C3%A3o
 [cfg]: https://github.com/totvs/advpl-vscode/wiki/Configura%C3%A7%C3%A3o
@@ -20,3 +22,5 @@
 [patch]: https://github.com/totvs/advpl-vscode/wiki/Gerenciador-de-Ambientes
 [comptxt]: https://github.com/totvs/advpl-vscode/wiki/Compila%C3%A7%C3%A3o-de-lista-de-arquivo
 [excluir]: https://github.com/totvs/advpl-vscode/wiki/Excluindo-fontes-do-RPO
+[webservice]: https://github.com/totvs/advpl-vscode/wiki/Gerar-Cliente-de-Web-Service
+[local]: https://github.com/totvs/advpl-vscode/wiki/Localiza%C3%A7%C3%A3o
