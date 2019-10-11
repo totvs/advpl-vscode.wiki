@@ -44,7 +44,7 @@ Adicionar ambiente via Wizzard | Barra de Título | -
 
 ### Adicionar ambiente via Wizzard
 
-Na barra de título da View de Gerenciamento de Ambientes há um ícone ```+```. Este chamará o assistente para criação de Ambientes. Para mais informações, consulte a Wiki a seguir: https://github.com/totvs/advpl-vscode/wiki/Wizard-para-criação-de-ambiente
+Na barra de título da View de Gerenciamento de Ambientes há um ícone ```+```. Este chamará o assistente para criação de Ambientes. Para mais informações, consulte a Wiki a seguir: https://github.com/totvs/advpl-vscode/wiki/Cria%C3%A7%C3%A3o-de-ambiente-facilitada
 
 ### Desabilitar o Gerenciador (View)
 
