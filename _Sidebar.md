@@ -19,7 +19,7 @@
 [debug]: https://github.com/totvs/advpl-vscode/wiki/Debugando-e-executando
 [webapp]: https://github.com/totvs/advpl-vscode/wiki/Utilizando-WebAPP
 [amb]: https://github.com/totvs/advpl-vscode/wiki/Gerenciador-de-Ambientes
-[patch]: https://github.com/totvs/advpl-vscode/wiki/Gerenciador-de-Ambientes
+[patch]: https://github.com/totvs/advpl-vscode/wiki/Trabalhando-com-Patchs
 [comptxt]: https://github.com/totvs/advpl-vscode/wiki/Compila%C3%A7%C3%A3o-de-lista-de-arquivo
 [excluir]: https://github.com/totvs/advpl-vscode/wiki/Excluindo-fontes-do-RPO
 [webservice]: https://github.com/totvs/advpl-vscode/wiki/Gerar-Cliente-de-Web-Service
