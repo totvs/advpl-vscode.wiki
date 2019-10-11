@@ -4,8 +4,8 @@
 * [Chave de Compilação][chave]
 * [Wizard de criação ambiente][wizard]
 * [Debugando][debug]
-* [Utilizando WEBAPP-SmartClient [webapp]
-* [Gerenciador de Ambientes] [amb]
+* [Utilizando WEBAPP-SmartClient][webapp]
+* [Gerenciador de Ambientes][amb]
 
 [install]: https://github.com/totvs/advpl-vscode/wiki/Instalando-a-extens%C3%A3o
 [cfg]: https://github.com/totvs/advpl-vscode/wiki/Configura%C3%A7%C3%A3o
