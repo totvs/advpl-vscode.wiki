@@ -7,6 +7,8 @@
 * [Utilizando WEBAPP-SmartClient][webapp]
 * [Gerenciador de Ambientes][amb]
 * [Trabalhando com Patchs][patch]
+* [Compilação de lista de arquivo][comptxt]
+* [Excluindo fontes do RPO][excluir]
 
 [install]: https://github.com/totvs/advpl-vscode/wiki/Instalando-a-extens%C3%A3o
 [cfg]: https://github.com/totvs/advpl-vscode/wiki/Configura%C3%A7%C3%A3o
@@ -16,3 +18,5 @@
 [webapp]: https://github.com/totvs/advpl-vscode/wiki/Utilizando-WebAPP
 [amb]: https://github.com/totvs/advpl-vscode/wiki/Gerenciador-de-Ambientes
 [patch]: https://github.com/totvs/advpl-vscode/wiki/Gerenciador-de-Ambientes
+[comptxt]: https://github.com/totvs/advpl-vscode/wiki/Compila%C3%A7%C3%A3o-de-lista-de-arquivo
+[excluir]: https://github.com/totvs/advpl-vscode/wiki/Excluindo-fontes-do-RPO
