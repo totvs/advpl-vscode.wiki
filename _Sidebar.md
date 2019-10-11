@@ -6,6 +6,7 @@
 * [Debugando][debug]
 * [Utilizando WEBAPP-SmartClient][webapp]
 * [Gerenciador de Ambientes][amb]
+* [Trabalhando com Patchs][patch]
 
 [install]: https://github.com/totvs/advpl-vscode/wiki/Instalando-a-extens%C3%A3o
 [cfg]: https://github.com/totvs/advpl-vscode/wiki/Configura%C3%A7%C3%A3o
@@ -14,3 +15,4 @@
 [debug]: https://github.com/totvs/advpl-vscode/wiki/Debugando-e-executando
 [webapp]: https://github.com/totvs/advpl-vscode/wiki/Utilizando-WebAPP
 [amb]: https://github.com/totvs/advpl-vscode/wiki/Gerenciador-de-Ambientes
+[patch]: https://github.com/totvs/advpl-vscode/wiki/Gerenciador-de-Ambientes
