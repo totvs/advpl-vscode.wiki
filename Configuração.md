@@ -15,6 +15,8 @@ Essa extensão contribui com as seguintes configurações.
 
 > * `totvs_language`: Permite ADVPL ou 4GL, se não for informado assume ADVPL.
 
+> * `webappPort`: Porta do WebApp caso se utilize esse tipo de SmartClient para debug
+
 > 
 
 
