@@ -6,6 +6,7 @@ Ao subir um server com o SSL LIGADO, irá apresentar a seguinte massagem no cons
 Adicionar a chave ssl com true, definir o serverVersion, dentro da configuração do ambiente:
 
 ` "ssl" : true`
+
  `"serverVersion": "191205P",`
 
 Exemplo:
@@ -47,3 +48,6 @@ Ao subir um server com o SSL DESLIGADO, irá apresentar a seguinte massagem no c
 
 `[INFO ][SERVER] [MPPORT] Multi Protocol Port not using SSL`
 
+Ai basta alterar o serverVersion para:
+
+ `"serverVersion": "191205P",`
