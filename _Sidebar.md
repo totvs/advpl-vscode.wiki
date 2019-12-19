@@ -11,6 +11,7 @@
 * [Excluindo fontes do RPO][excluir]
 * [Gerar Cliente de Web Service][webservice]
 * [Localização][local]
+* [Binário 191205P][novobin]
 
 [install]: https://github.com/totvs/advpl-vscode/wiki/Instalando-a-extens%C3%A3o
 [cfg]: https://github.com/totvs/advpl-vscode/wiki/Configura%C3%A7%C3%A3o
@@ -24,3 +25,4 @@
 [excluir]: https://github.com/totvs/advpl-vscode/wiki/Excluindo-fontes-do-RPO
 [webservice]: https://github.com/totvs/advpl-vscode/wiki/Gerar-Cliente-de-Web-Service
 [local]: https://github.com/totvs/advpl-vscode/wiki/Localiza%C3%A7%C3%A3o
+[novobin]: https://github.com/totvs/advpl-vscode/wiki/Suporte-ao-bin%C3%A1rio-191205P
