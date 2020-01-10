@@ -1,3 +1,10 @@
+## Gerando ID para chave de compilação
+
+Abra o VS Code Quick Open (atalho Ctrl +Shift + P),e escolher:
+
+`Advpl - Compiler Auth - ID Code Authorization to be requested by Totvs.`
+
+
 ## Preenchendo as configurações de chave de compilação
 As variáveis abaixo devem ser preenchidas caso você tenha uma senha de compilação. Caso você deseje pegar o ID utilizado pelo VSCODE para gerar uma nova chave, veja o comando getAuthorizationId
 
