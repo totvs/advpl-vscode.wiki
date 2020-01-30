@@ -1,11 +1,9 @@
-Devido a visual code não possuir uma maneira de customizar a interface gráfica, foi necessário a implementação da geração e aplicação de patch de maneira diferenciada.
-
 A seguir veremos com gerar os patches e como aplicar os mesmos.
 
 # Configuração
 Antes de gerar o patch lembre-se de configurar a seguinte chave nas configurações do Json:
 
-`advpl.pathPatchBuild: c:\\patchs\\`
+`"advpl.pathPatchBuild": "c:\\patchs\\"`
 
 **C:\patchs** é o padrão.
 
@@ -14,8 +12,7 @@ Obs. O diretório precisa existir. Ele não será criado.
 # Criando um patch
 
 Para gerar um patch devemos criar um novo arquivo com a extensão(.txt). E colocarmos o nome com extensão de cada arquivo que queremos gerar, 1 por linha.
-Por exemplo, para gerar um patch com com os fontes fwapp e fwformview, criamos um arquivos assim:
-
+Por exemplo, para gerar um patch com com os fontes `fwapp` e `fwformview`, criamos um arquivos assim:
 
 ```
 fwapp.prw
@@ -43,7 +40,7 @@ A chamada também pode ser via comando:
 
 Após a seleção do arquivo (somente extensões **.ptm** são aceitas) o Patch será aplicado no ambiente ativo.
 
-> Para visualizar os resultados, abra o console em View->OutPut(Ctrl+Shift+U) do lado direito, escolha no combo box Advpl ou visualize no Console Log do AppServer.
+> Para visualizar os resultados, abra o console em View->OutPut (Ctrl+Shift+U) do lado direito, escolha no combo box Advpl ou visualize no Console Log do AppServer.
 
 ## Via File Explorer:
 
@@ -51,11 +48,16 @@ Com o ambiente correto selecionado, basta achar o arquivo do patch no explorer d
 
 **Advpl - Patch - Apply - Aplica um Patch(PTM).**
 
-> Para visualizar os resultados, abra o console em View->OutPut(Ctrl+Shift+U) do lado direito, escolha no combo box Advpl ou visualize no Console Log do AppServer.
+> Para visualizar os resultados, abra o console em View->OutPut (Ctrl+Shift+U) do lado direito, escolha no combo box Advpl ou visualize no Console Log do AppServer.
 
 ## Somente Atualizados:
 
 A partir da Versão **0.14.0**, a extensão permite aplicar somente fontes atualizados do Patch.
+
+> **Importante:**
+>
+> - Essa funcionalidade só está disponível na versão Alpha. Para utilizar habilite a configuração `"advpl.alpha_compile": true`
+> - Após alterar essa configuração, será necessário refazer o `passwordCipher` dos ambientes
 
 Após a aplicação via _File Explorer_ ou _Seleção de Arquivo_, o usuário será questionado se deseja `Aplicar somente fontes atualizados?`
 
