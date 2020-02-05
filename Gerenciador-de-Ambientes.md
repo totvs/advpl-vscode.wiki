@@ -4,8 +4,6 @@ Agora é possível Gerenciar de forma intuitiva todos os ambientes já configura
 
 ![Demo Gerenciador de Ambientes](https://user-images.githubusercontent.com/10109480/62988989-b4037d00-be1c-11e9-81df-1adae1f71e19.png)
 
-<center>Demonstração do Gerenciador de Ambientes</center>
-
 A visão Gerenciador de Ambientes ficará disponível assim que a extensão AdvPL for iniciada, e está localizada dentro da visão principal Explorer, abaixo da listagem dos arquivos do Workspace.
 
 > **Atenção!** O uso dessa visão não impacta na performance do VsCode nem mesmo muda o funcionamento da Extensão. Apenas permite que as configurações sejam gerenciadas de forma intuitiva.
@@ -57,7 +55,5 @@ Na barra de título da View de Gerenciamento de Ambientes há um ícone ``+`` Es
 Se você deseja desabilitar o Gerenciador de Ambientes ``:(`` basta que na barra de título da Visão você clique com botão direito do mouse, depois esconda a View.
 
 ![Escondendo a Visão](https://user-images.githubusercontent.com/10109480/62910384-a5eb2900-bd56-11e9-903c-c541f440789c.png)
-
-<center>Escondendo o Gerenciador de Ambientes</center>
 
 > **Atenção!** O uso dessa visão não impacta na performance do VsCode nem mesmo muda o funcionamento da Extensão. Apenas permite que as configurações sejam gerenciadas de forma intuitiva
