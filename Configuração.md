@@ -1,66 +1,71 @@
-Essa extensão contribui com as seguintes configurações.
+Essa extensão contribui com as seguintes configurações:
 
-> `advpl.environments` : Array com os ambientes configurados
+```json
+{
+  "advpl.environments": [ //Array com os ambientes configurados
+    {
+      // Cada ambiente deve especificar:   
+      "name": "", // Nome para o ambiente, caso não informado sera utilizado o enviroment para a seleção
+      "environment": "", // Nome do ambiente que será feito o debug e a compilação
+      "serverVersion": "", // Versão do server - Atualmente suporta o 131227A, 170117A e 191205P
+      "server": "", // Server IP, Padrão: localhost                  
+      "port": "", // Porta do servidor
+      "user": "", // Nome do usuário para se conectar no Protheus, se não informado utiliza "Admin"
+      "passwordCipher": "", // Senha criptografada do usuário de login no Protheus, para gerá-la utilize o comando CipherPassword
+      "includeList": "", // Lista de diretórios separado por ponto-e-vírugla. Exemplo: "C:\\Protheus\\include\\;C:\\Protheus\\include_2\\" (É possível utilizar "${workspaceRoot}" para compor o path, ex: "${workspaceRoot}/include")
+      "smartClientPath": "", // Caminho completo para o diretório do smartclient. Esse diretório precisa possuir o apppre.exe e o smartclient.exe. Exemplo: "C:\\Protheus\\smartclient\\"  No caso de OSX: Exemplo: "/Applications/smartclient.app/Contents/MacOS/"
+      "totvs_language": "", // Permite ADVPL ou 4GL, se não for informado assume ADVPL.
+      "webappPort": "",  // Porta do WebApp caso se utilize esse tipo de SmartClient para debug
+      "enable": true, // Extension point para controlar se o ambiente estará disponível para escolha ou não
+      "defragPackAllInfo": false, // Se true, ao desfragmentar será limpado todo o histórico de atualizações, deixando o RPO menor ainda
+    }
+  ],
 
-> Cada ambiente deve especificar:   
-> * `name` : Nome para o ambiente, caso não informado sera utilizado o enviroment para a seleção
-> * `environment`: Nome do ambiente que será feito o debug e a compilação
-> * `serverVersion`.": Versão do server - Atualmente suporta o 131227A , 170117A
-> * `server`: Server IP, Padrão: localhost                  
-> * `port` : Porta do servidor
-> * `user`: Nome do usuário para se conectar no Protheus, se não informado utiliza "Admin"
-> * `passwordCipher` : Senha criptografada do usuário de login no Protheus, para gerá-la utilize o comando CipherPassword
-> * `includeList`: Lista de diretórios separado por ponto-e-vírugla. Exemplo: `C:\\Protheus\\include\\;C:\\Protheus\\include_2\\` (É possível utilizar "${workspaceRoot}" para compor o *path*, ex: "${workspaceRoot}/include")
-> * `smartClientPath`: Caminho completo para o diretório do smartclient. Esse diretório precisa possuir o apppre.exe e o smartclient.exe. Exemplo: `C:\\Protheus\\smartclient\\`  No caso de OSX: Exemplo: `/Applications/smartclient.app/Contents/MacOS/`
+  "advpl.selectedEnvironment": "", // Ambiente atualmente selecionado
+  "advpl.startProgram": "", // Módulo ou função que será sugerido no launch do Debug
+  "compileFolderRegex": "", // Regex que ira validar se na compilação de folders, o arquivo irá ser compilado ou não.
 
-> * `totvs_language`: Permite ADVPL ou 4GL, se não for informado assume ADVPL.
+  // Compilação
+  "advpl.compile_force_recompile": false, // Caso esteja como true, força recompilar os fontes mesmo que não tiveram alteração.
+  "advpl.compile_threads": 4, // Numero de Threads que serão utilizadas quando se compila uma Folder, o padrão é 4. Aumentar para mais de 4 Threads, fara o uso de CPU ficar bem alto
 
-> * `webappPort`: Porta do WebApp caso se utilize esse tipo de SmartClient para debug
+  // Log 
+  "advpl.logger": false, // Cria um log da execução na pasta %temp% conforme SO
+}
+```
 
-> 
-
-
-* `advpl.selectedEnvironment` Ambiente atualmente selecionado
-
-* `advpl.startProgram`: Módulo ou função que será sugerido no launch do Debug
-* `compileFolderRegex`: Regex que ira validar se na compilação de folders, o arquivo irá ser compilado ou não.
-
-Compilação
-* `advpl.compile_force_recompile` : Caso esteja como true, força recompilar os fontes mesmo que não tiveram alteração.
-* `advpl.compile_threads` : Numero de Threads que serão utilizadas quando se compila uma Folder, o padrão é 4. Aumentar para mais de 4 Threads, fara o uso de CPU ficar bem alto
-
-Log 
-* `advpl.logger`: Crie um log da execução
+> Para uso do Binário 191205P, consulte tambem a [documentação deste](https://github.com/totvs/advpl-vscode/wiki/Suporte-ao-binário-191205P).
 
 ### Chave de compilação
-[Clique aqui](https://github.com/killerall/advpl-vscode/wiki/Chave-de-compila%C3%A7%C3%A3o#preenchimento-baseado-no-arquivo-de-chave-de-compila%C3%A7%C3%A3o-aut) para ver como trabalhar com chave de compilação
+
+[Clique aqui](https://github.com/totvs/advpl-vscode/wiki/Chave-de-compilação#preenchimento-baseado-no-arquivo-de-chave-de-compilação-aut) para ver como trabalhar com chave de compilação
 
 ## Configuração de Encode dos arquivos.
-O Visual Code padrão utiliza utf8 como encode dos arquivos abertos. O TDS utiliza como padrão o windows1252, caso você
-utilize fontes nos dois ambientes é recomendando mudar o encode do utf8 para windows1252.
+O Visual Code padrão utiliza UTF-8 como encode dos arquivos abertos. O TDS utiliza como padrão o **windows1252**, caso você
+utilize fontes nos dois ambientes é recomendando mudar o encode do UTF-8 para windows1252.
 
 
 Para proceder isso vá em Files -> Preferences -> WorkSpace
 Será aberto na direta os valores default, e na esquerda os seus valores.
 
-```
+```json
 {
-"files.encoding": "windows1252"
+  "files.encoding": "windows1252"
 }
 ```
 
-# Comandos adicionados ao visual code
+# Comandos adicionados ao VsCode
 
 ## Configuração de Patchs
 * `advpl.pathPatchBuild` :  Patch do cliente que deve existir para geracao de patchs. Caso o arquivo ja exista, será sobrescrito (É possível utilizar "${workspaceRoot}" para compor o *path*, ex: "${workspaceRoot}/patchBuild").
 
 ## Debug
-* `advpl.debug_multiThread` : Caso seja colocado com true, habilita o debug multi Thread.
+* `advpl.debug_multiThread` : Caso seja colocado com true, habilita o debug multi Thread. Obs.: No canto inferior esquerdo do VsCode, existe uma opção que permite alternar essa configuração.
 * `advpl.debug_ignoreSourceNotFound` : Ignorar os fontes não encotrados no debug.
 * `advpl.debug_showTables` : Mostra as tabelas abertas.
 * `advpl.debug_showPrivates` : Mostra as variaveis Privates.
 * `advpl.debug_showPublic` : Mostra as variaveis Publicas.
-* `advpl.debug_showStatics` : Mostra as variaveis Estaticas .
+* `advpl.debug_showStatics` : Mostra as variaveis Estaticas.
 
 ## Gerar senha de acesso ao um ambiente.
 
@@ -79,7 +84,7 @@ Caso você utilize liberação de compilação e necessite de uma para o VS code
 > Ao começar a digitar o comando o VS code ira já sugerir as correspondências, não sendo necessário digitar o comando inteiro.
 
 Exemplo de arquivo de configuração:
-```
+```json
 {
   "advpl.environments":[{
     "smartClientPath": "C:\\binarios\\P12\\last_tfs\\smartclient\\",
@@ -110,5 +115,8 @@ Exemplo de arquivo de configuração:
 ```
 
 ## Selecionando o Ambiente em execução
+
 Após configurar os ambientes, no canto inferior direito, do lado do esquilo é possível visualizar o ambiente corrente.
 Caso queira muda-lo basta clicar sobre a barra , será apresentando uma lista de ambientes configurados.
+
+Também é possível selecionar os ambientes pela visão [Gerenciador de Ambientes](https://github.com/totvs/advpl-vscode/wiki/Gerenciador-de-Ambientes) presente na aba Explorer do VsCode.
