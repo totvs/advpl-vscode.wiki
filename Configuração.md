@@ -1,6 +1,6 @@
 Essa extensão contribui com as seguintes configurações:
 
-```json
+```jsonc
 {
   "advpl.environments": [ //Array com os ambientes configurados
     {
@@ -84,7 +84,7 @@ Caso você utilize liberação de compilação e necessite de uma para o VS code
 > Ao começar a digitar o comando o VS code ira já sugerir as correspondências, não sendo necessário digitar o comando inteiro.
 
 Exemplo de arquivo de configuração:
-```json
+```jsonc
 {
   "advpl.environments":[{
     "smartClientPath": "C:\\binarios\\P12\\last_tfs\\smartclient\\",
