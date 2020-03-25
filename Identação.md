@@ -19,7 +19,7 @@ Pode ser configurada a identação automática de código com as configurações
 
 - **Formatação global** (se o tipo de fonte que está usando tem um formatador ele vai identar ao salvar ou colar):
   
-  ```json
+  ```jsonc
   {
     /*formatação quando salva o arquivo*/
     "editor.formatOnSave": true,
@@ -30,7 +30,7 @@ Pode ser configurada a identação automática de código com as configurações
 
 - **Formatação por linguagem** (neste caso só irá formatar códigos AdvPL):
 
-  ```json
+  ```jsonc
   {
     /* formatação quando salva o arquivo */
     "editor.formatOnSave": false,
@@ -52,7 +52,7 @@ Pode-se definir no settings.json se a identação usará **tabulação** ou **es
 
 - **Uso de tabulação**:
 
-  ```json
+  ```jsonc
   {
     /* define que usa tabulações */
     "editor.insertSpaces": false,
@@ -63,7 +63,7 @@ Pode-se definir no settings.json se a identação usará **tabulação** ou **es
 
 - **Uso de espaços**:
 
-  ```json
+  ```jsonc
   {
     /* define que usa espaços*/
     "editor.insertSpaces": true,
