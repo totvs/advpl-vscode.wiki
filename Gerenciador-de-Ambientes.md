@@ -16,7 +16,7 @@ Importar todos os ambientes configurados no AppServer | Serviço | Somente quand
 Aplicar Patch (PTM) | Ambiente | Somente quando o mesmo *estiver* conectado
 Conectar | Ambiente | Somente quando o mesmo *não* estiver conectado
 Renomear | Todos | -
-Desabilitar | Ambiente | Somente quando o mesmo *não* estiver conectado
+Deletar | Ambiente | Somente quando o mesmo *não* estiver conectado
 Desfragmentar | Ambiente | Somente quando o mesmo *estiver* conectado
 Listar Funções compiladas | Ambiente | Somente quando o mesmo *estiver* conectado
 Listar Objetos compilados | Ambiente | Somente quando o mesmo *estiver* conectado
