@@ -24,7 +24,7 @@ Pode ser configurada a identação automática de código com as configurações
     /*formatação quando salva o arquivo*/
     "editor.formatOnSave": true,
     /*formatação quando cola no arquivo*/
-    "editor.formatOnSave": true
+    "editor.formatOnPaste": true
   }
   ```
 
@@ -35,13 +35,13 @@ Pode ser configurada a identação automática de código com as configurações
     /* formatação quando salva o arquivo */
     "editor.formatOnSave": false,
     /* formatação quando cola no arquivo */
-    "editor.formatOnSave": false,
+    "editor.formatOnPaste": false,
     /* limita as configurações para o escopo da linguagem AdvPL */
     "[advpl]": {
       /* formatação quando salva o arquivo */
       "editor.formatOnSave": true,
       /* formatação quando cola no arquivo */
-      "editor.formatOnSave": true
+      "editor.formatOnPaste": true
     }
   }
   ```
