@@ -5,9 +5,9 @@ Essa extensão contribui com as seguintes configurações:
   "advpl.environments": [ //Array com os ambientes configurados
     {
       // Cada ambiente deve especificar:   
-      "name": "", // Nome para o ambiente, caso não informado sera utilizado o enviroment para a seleção
+      "name": "", // Nome para o ambiente, caso não informado será utilizado o environment para a seleção
       "environment": "", // Nome do ambiente que será feito o debug e a compilação
-      "serverVersion": "", // Versão do server - Atualmente suporta o 131227A, 170117A e 191205P
+      "serverVersion": "", // Versão do server - Atualmente suporta o 131227A, 170117A, 191205P e 210324P
       "server": "", // Server IP, Padrão: localhost                  
       "port": "", // Porta do servidor
       "user": "", // Nome do usuário para se conectar no Protheus, se não informado utiliza "Admin"
@@ -34,18 +34,20 @@ Essa extensão contribui com as seguintes configurações:
 }
 ```
 
-> Para uso do Binário 191205P, consulte tambem a [documentação deste](https://github.com/totvs/advpl-vscode/wiki/Suporte-ao-binário-191205P).
+> Para uso do Binário 191205P, consulte também a [documentação deste](https://github.com/totvs/advpl-vscode/wiki/Suporte-ao-binário-191205P).
 
-### Chave de compilação
+### Chave/Token de compilação
 
-[Clique aqui](https://github.com/totvs/advpl-vscode/wiki/Chave-de-compilação#preenchimento-baseado-no-arquivo-de-chave-de-compilação-aut) para ver como trabalhar com chave de compilação
+- [Clique aqui](https://github.com/totvs/advpl-vscode/wiki/Chave-de-compilação#preenchimento-baseado-no-arquivo-de-chave-de-compilação-aut) para saber como configurar uma **chave de compilação** (até binário 191205P).
+
+- [Clique aqui](https://github.com/totvs/advpl-vscode/wiki/Chave-de-compilação#token-de-compilação) para saber como configurar um **token de compilação** (a partir do binário 210324P).
 
 ## Configuração de Encode dos arquivos.
+
 O Visual Code padrão utiliza UTF-8 como encode dos arquivos abertos. O TDS utiliza como padrão o **windows1252**, caso você
 utilize fontes nos dois ambientes é recomendando mudar o encode do UTF-8 para windows1252.
 
-
-Para proceder isso vá em Files -> Preferences -> WorkSpace
+Para proceder isso vá em Files -> Preferences -> Workspace
 Será aberto na direta os valores default, e na esquerda os seus valores.
 
 ```json
@@ -54,14 +56,14 @@ Será aberto na direta os valores default, e na esquerda os seus valores.
 }
 ```
 
-# Comandos adicionados ao VsCode
+# Configurações adicionados ao VSCode
 
 ## Configuração de Patchs
-* `advpl.pathPatchBuild` :  Patch do cliente que deve existir para geracao de patchs. Caso o arquivo ja exista, será sobrescrito (É possível utilizar "${workspaceRoot}" para compor o *path*, ex: "${workspaceRoot}/patchBuild").
+* `advpl.pathPatchBuild` :  Patch do cliente que deve existir para geração de patches. Caso o arquivo já exista, será sobrescrito (É possível utilizar "${workspaceRoot}" para compor o *path*, ex: "${workspaceRoot}/patchBuild").
 
 ## Debug
-* `advpl.debug_multiThread` : Caso seja colocado com true, habilita o debug multi Thread. Obs.: No canto inferior esquerdo do VsCode, existe uma opção que permite alternar essa configuração.
-* `advpl.debug_ignoreSourceNotFound` : Ignorar os fontes não encotrados no debug.
+* `advpl.debug_multiThread` : Caso seja colocado com true, habilita o debug multi Thread. Obs.: No canto inferior esquerdo do VSCode, existe uma opção que permite alternar essa configuração.
+* `advpl.debug_ignoreSourceNotFound` : Ignorar os fontes não encontrados no debug.
 * `advpl.debug_showTables` : Mostra as tabelas abertas.
 * `advpl.debug_showPrivates` : Mostra as variaveis Privates.
 * `advpl.debug_showPublic` : Mostra as variaveis Publicas.
@@ -72,9 +74,10 @@ Será aberto na direta os valores default, e na esquerda os seus valores.
 Para gerar uma chave devemos usar o VS Code Quick Open (atalho Ctrl + Shift + P) e digitar:
 
 `>cipher `
-Será apresentado um inputbox para digitar a senha. Ao confirmar o VsCode ira apresentar a senha criptografada.
+Será apresentado um input box para digitar a senha. Ao confirmar o VSCode ira apresentar a senha criptografada.
 que deve ser colocada no `advpl.passwordCipher`.
 
+Caso o ambiente já esteja configurado, também é possível alterar a senha pela visão [Gerenciador de Ambientes](https://github.com/totvs/advpl-vscode/wiki/Gerenciador-de-Ambientes) presente na aba Explorer do VSCode.
 
 ## Pegando o código de liberação autorização TOTVS
 Caso você utilize liberação de compilação e necessite de uma para o VS code, abra o VS Code Quick Open (atalho Ctrl + Shift + P),e digitar:
@@ -117,6 +120,6 @@ Exemplo de arquivo de configuração:
 ## Selecionando o Ambiente em execução
 
 Após configurar os ambientes, no canto inferior direito, do lado do esquilo é possível visualizar o ambiente corrente.
-Caso queira muda-lo basta clicar sobre a barra , será apresentando uma lista de ambientes configurados.
+Caso queira muda-lo basta clicar sobre a barra, será apresentando uma lista de ambientes configurados.
 
-Também é possível selecionar os ambientes pela visão [Gerenciador de Ambientes](https://github.com/totvs/advpl-vscode/wiki/Gerenciador-de-Ambientes) presente na aba Explorer do VsCode.
+Também é possível selecionar os ambientes pela visão [Gerenciador de Ambientes](https://github.com/totvs/advpl-vscode/wiki/Gerenciador-de-Ambientes) presente na aba Explorer do VSCode.
