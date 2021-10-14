@@ -6,6 +6,8 @@ Abra o menu de comando do Visual Code (Ctrl+Shift+F1) e seleciona a opção:
 
 > Advpl - Env - Imprime todas os fontes e datas do rpo.
 
+Ou clique com direito no ambiente conectado pela visão [Gerenciador de Ambientes](https://github.com/totvs/advpl-vscode/wiki/Gerenciador-de-Ambientes) presente na aba Explorer do VSCode > `Listar Objetos compilados`.
+
 Será criado um novo arquivo na workspace chamado rpoInfo.log , com os fontes e suas datas para aquele ambiente.
 Exemplo do arquivo gerado:
 
@@ -44,6 +46,8 @@ Abra o menu de comando do Visual Code (Ctrl+Shift+F1) e seleciona a opção:
 
 > Advpl - Env - Imprime todas as funcoes do rpo por fonte.
 
+Ou clique com direito no ambiente conectado pela visão [Gerenciador de Ambientes](https://github.com/totvs/advpl-vscode/wiki/Gerenciador-de-Ambientes) presente na aba Explorer do VSCode > `Listar Funções compiladas`.
+
 Será criado um novo arquivo na workspace chamado rpoInfo.log , com os fontes e suas datas para aquele ambiente e suas respectivas funções.
 Exemplo do arquivo gerado:
 
@@ -64,5 +68,3 @@ Exemplo do arquivo gerado:
 > Functions:  
 
 > ACDA050  
-
-
