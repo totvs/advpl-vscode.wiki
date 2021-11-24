@@ -69,6 +69,9 @@ Será aberto na direta os valores default, e na esquerda os seus valores.
 * `advpl.debug_showPublic` : Mostra as variaveis Publicas.
 * `advpl.debug_showStatics` : Mostra as variaveis Estaticas.
 
+### Parâmetros adicionais do SmartClient
+Veja a Wiki [Debugando e executando](https://github.com/totvs/advpl-vscode/wiki/Debugando-e-executando#par%C3%A2metros-adicionais-do-smartclient)
+
 ## Gerar senha de acesso ao um ambiente.
 
 Para gerar uma chave devemos usar o VS Code Quick Open (atalho Ctrl + Shift + P) e digitar:
