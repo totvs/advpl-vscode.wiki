@@ -2,7 +2,7 @@ A partir da release 0.12.0 a extensão possui um novo recurso que dará mais ace
 
 Agora é possível Gerenciar de forma intuitiva todos os ambientes já configurados e até mesmo os novos que forem sendo criados:
 
-![Demo Gerenciador de Ambientes](https://user-images.githubusercontent.com/10109480/62988989-b4037d00-be1c-11e9-81df-1adae1f71e19.png)
+![Demo Gerenciador de Ambientes](https://user-images.githubusercontent.com/10109480/181027955-066cec99-cbb3-4291-b068-5bedd2ff11a5.png)
 
 A visão Gerenciador de Ambientes ficará disponível assim que a extensão AdvPL for iniciada, e está localizada dentro da visão principal Explorer, abaixo da listagem dos arquivos do Workspace.
 
@@ -14,12 +14,13 @@ Funcionalidade | Nível de Exibição | Condição |
 ---------------|:-----------------:|----------|
 Importar todos os ambientes configurados no AppServer | Serviço | Somente quando o mesmo *estiver* conectado
 Aplicar Patch (PTM) | Ambiente | Somente quando o mesmo *estiver* conectado
-Conectar | Ambiente | Somente quando o mesmo *não* estiver conectado
-Renomear | Todos | -
-Deletar | Ambiente | Somente quando o mesmo *não* estiver conectado
 Desfragmentar | Ambiente | Somente quando o mesmo *estiver* conectado
 Listar Funções compiladas | Ambiente | Somente quando o mesmo *estiver* conectado
 Listar Objetos compilados | Ambiente | Somente quando o mesmo *estiver* conectado
+Alterar Senha | Ambiente | -
+Conectar | Ambiente | Somente quando o mesmo *não* estiver conectado
+Deletar | Ambiente | Somente quando o mesmo *não* estiver conectado
+Renomear | Todos | -
 Adicionar ambiente via Wizzard | Barra de Título | -
 Recolher tudo | Barra de Título | -
 
