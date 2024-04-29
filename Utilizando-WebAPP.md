@@ -7,9 +7,8 @@ https://tdn.totvs.com/display/tec/WebApp+-+Configurando+nativamente+o+Applicatio
 #Debugando ou Executando via VSCODE.
 Uma vez o WEBAPP configurado com o link acima, podemos configurar a extensão para ao dar F5 debugar abrindo esse smartclient.
 
-Para tanto, precisamos fazer 2 coisas.
+Para tanto, precisamos configurar 2 parametros no launch. json: "webapp" como true ,"webappUrl" com a url que responde o webapp.
 
-1. Adicionar o parametro "webapp": true no launch.
 
 **Exemplo** de launch para web:
 
@@ -29,13 +28,6 @@ Para tanto, precisamos fazer 2 coisas.
         }
 
 ```
-
-2. ~E na configuração do ambiente é necessário dizer a porta que o webapp usa:~
-
-```
-"webappPort": "8486"
-```
+> Obs.: Em ambientes com Porta Multi Protocolo e APP_ENVIRONMENT ativos, o comportamento do WebApp muda, não funcionando mais o acesso pela porta do WebApp, e sim pela porta MPP com path `/webapp` na URL, no parametro webappUrl.
 
 A partir da versão **0.17.0** não existe mais a necessidade de definir a configuração `webappPort`, pois ela foi substituída pela `webappUrl` no launch, permitindo assim definir outras necessidades com debug via WebApp como: protocolo (HTTP/HTTPS), server/dns e porta (Multi protocolo ou WebApp) além do path do Webapp.
-
-> Obs.: Em ambientes com Porta Multi Protocolo e APP_ENVIRONMENT ativos, o comportamento do WebApp muda, não funcionando mais o acesso pela porta do WebApp, e sim pela porta MPP com path `/webapp` na URL.
