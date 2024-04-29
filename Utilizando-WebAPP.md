@@ -9,8 +9,9 @@ Uma vez o WEBAPP configurado com o link acima, podemos configurar a extensão pa
 
 Para tanto, precisamos fazer 2 coisas.
 
-Adicionar o parametro "webapp": true no launch.
-Exemplo de launch para web:
+1. Adicionar o parametro "webapp": true no launch.
+
+**Exemplo** de launch para web:
 
 ```
    {
@@ -29,7 +30,7 @@ Exemplo de launch para web:
 
 ```
 
-~E na configuração do ambiente é necessário dizer a porta que o webapp usa:~
+2. ~E na configuração do ambiente é necessário dizer a porta que o webapp usa:~
 
 ```
 "webappPort": "8486"
