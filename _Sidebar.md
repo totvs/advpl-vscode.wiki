@@ -4,7 +4,7 @@
 * [Chave/Token de Compilação][chave]
 * [Wizard de criação ambiente][wizard]
 * [Debugando][debug]
-* [Utilizando WEBAPP-SmartClient][webapp]
+* [Utilizando WebApp][webapp]
 * [Gerenciador de Ambientes][amb]
 * [Trabalhando com Patches][patch]
 * [Compilação de lista de arquivo][comptxt]
